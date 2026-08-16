@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:200,Alice - Alpha
+songs/alpha.mp3
+#EXTINF:185,Bob - Beta
+songs/beta.mp3
+#EXTINF:210,Carol - Gamma
+songs/gamma.mp3
+#EXTINF:195,Dave - Delta
+songs/delta.mp3
+#EXTINF:220,Alice - Epsilon
+songs/epsilon.mp3
+#EXTINF:180,Eve - Zeta
+songs/zeta.mp3
